@@ -1,0 +1,388 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Faisco — 你想知道的，先问清楚再决定</title><meta name="description" content="Faisco 用问答的方式带你了解服务：选哪档套餐、客户端怎么装、流量怎么算，先把问题问清楚，再决定要不要开始。"><meta name="keywords" content="Faisco,套餐选择,流量套餐,客户端,常见问题"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-e4f1f93ba9.qhacl.cn/"><meta property="og:type" content="website"><meta property="og:title" content="Faisco — 你想知道的，先问清楚再决定"><meta property="og:description" content="Faisco 用问答的方式带你了解服务：选哪档套餐、客户端怎么装、流量怎么算，先把问题问清楚，再决定要不要开始。"><meta property="og:url" content="https://p-e4f1f93ba9.qhacl.cn/"><meta property="og:site_name" content="Faisco"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-e4f1f93ba9.qhacl.cn/", "name": "Faisco — 你想知道的，先问清楚再决定", "description": "Faisco 用问答的方式带你了解服务：选哪档套餐、客户端怎么装、流量怎么算，先把问题问清楚，再决定要不要开始。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="d05fa2977c07784ec3ecc8c4:c9241dd813803c13d2f0ee39b5950855eec69ec95d51a0e8d3be62d9308da756:8f9bbf427e0219769cde"></head><body id="top"><style>
+:root{--deep:#0b2545;--deep-2:#13315c;--deep-3:#1d4568;--amber:#f4a825;--amber-soft:#f7c66b;--ink:#0e1b2c;--paper:#f7f4ee;--line:#d8d2c4}
+*{margin:0;padding:0;box-sizing:border-box}
+html{}
+body{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8;font-size:16px}
+a{color:var(--deep);text-decoration:none}
+a:hover{color:var(--amber)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* 顶部面包屑与目录 */
+.crumbs{background:var(--deep);color:#c9d6e8;font-size:13px;padding:10px 0}
+.crumbs .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+.crumbs ol{list-style:none;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs ol li::after{content:"/";margin-left:8px;color:#5a7396}
+.crumbs ol li:last-child::after{content:""}
+.crumbs ol li:last-child{color:var(--amber)}
+.toc{display:flex;gap:16px;flex-wrap:wrap}
+.toc a{color:#c9d6e8;border-bottom:1px dashed #5a7396;padding-bottom:1px}
+.toc a:hover{color:var(--amber);border-color:var(--amber)}
+
+/* 首屏：窄栏居左 + 大面积留白 */
+.hero{background:var(--paper);padding:96px 0 120px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:64px}
+.hero-kicker{display:inline-block;font-size:12px;letter-spacing:.25em;color:var(--deep-3);border:1px solid var(--deep-3);padding:4px 12px;margin-bottom:28px}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.1;color:var(--deep);letter-spacing:.02em;margin-bottom:24px}
+.hero h1 span{color:var(--amber)}
+.hero-lede{font-size:18px;color:#33465e;margin-bottom:36px}
+.hero-qs{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.hero-qs a{display:flex;justify-content:space-between;align-items:baseline;padding:14px 4px;border-bottom:1px solid var(--line);font-size:15px;color:var(--deep-2)}
+.hero-qs a em{font-style:normal;color:var(--amber);font-size:13px;letter-spacing:.1em}
+.hero-qs a:hover{background:#fff;padding-left:12px}
+.hero-note{grid-column:2;align-self:end;font-size:13px;color:#8a94a3;max-width:280px;line-height:1.7}
+
+/* 通用区块 */
+section{padding:88px 0}
+.sec-head{margin-bottom:48px;max-width:640px}
+.sec-head .no{font-size:12px;letter-spacing:.3em;color:var(--amber);display:block;margin-bottom:10px}
+.sec-head h2{font-size:clamp(26px,3.4vw,36px);color:var(--deep);line-height:1.25;margin-bottom:14px}
+.sec-head p{color:#4a5b70}
+
+/* 问答引导式小标题 */
+.q-label{display:inline-block;font-size:12px;letter-spacing:.2em;color:var(--amber);margin-bottom:8px}
+
+/* 编号大字压底卡片 */
+.num-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.num-card{position:relative;background:#fff;border:1px solid var(--line);padding:28px 24px 88px;overflow:hidden}
+.num-card .bignum{position:absolute;bottom:-24px;right:8px;font-size:110px;font-weight:800;line-height:1;color:var(--paper);-webkit-text-stroke:1px var(--line);pointer-events:none;user-select:none}
+.num-card h3{font-size:19px;color:var(--deep);margin-bottom:12px;position:relative}
+.num-card p{font-size:14.5px;color:#4a5b70;position:relative}
+
+/* 阶梯式套餐 */
+.plans{background:var(--deep);color:#e8eef7}
+.plans .sec-head h2{color:#fff}
+.plans .sec-head p{color:#a9bcd4}
+.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:end}
+.plan{position:relative;background:var(--deep-2);border:1px solid var(--deep-3);padding:32px 26px 96px;overflow:hidden}
+.plan .bignum{position:absolute;bottom:-30px;right:4px;font-size:130px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1px var(--deep-3);pointer-events:none;user-select:none}
+.plan.step-2{background:var(--deep-3);border-color:var(--amber);padding-top:52px;padding-bottom:120px}
+.plan.step-3{padding-top:32px}
+.plan .tag{position:absolute;top:0;left:0;background:var(--amber);color:var(--deep);font-size:12px;letter-spacing:.15em;padding:5px 14px;font-weight:600}
+.plan h3{font-size:22px;color:#fff;margin-bottom:6px;position:relative}
+.plan .price{font-size:30px;color:var(--amber);font-weight:700;margin-bottom:4px;position:relative}
+.plan .annual{font-size:13px;color:#a9bcd4;margin-bottom:20px;position:relative}
+.plan ul{list-style:none;position:relative}
+.plan ul li{font-size:14px;color:#d5e0ee;padding:8px 0 8px 20px;border-bottom:1px dashed rgba(255,255,255,.12);position:relative}
+.plan ul li::before{content:"?";position:absolute;left:0;color:var(--amber);font-weight:700}
+.plan .cta{display:inline-block;margin-top:22px;position:relative;border:1px solid var(--amber);color:var(--amber);padding:9px 22px;font-size:14px;letter-spacing:.05em}
+.plan .cta:hover{background:var(--amber);color:var(--deep)}
+
+/* 使用说明：编号大字压底步骤 */
+.steps .num-grid{grid-template-columns:repeat(4,1fr)}
+
+/* 客户端 */
+.clients{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.client-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.client-row{position:relative;display:grid;grid-template-columns:120px 1fr auto;gap:24px;align-items:center;padding:26px 20px;border-bottom:1px solid var(--line);overflow:hidden}
+.client-row .bignum{position:absolute;bottom:-28px;right:6px;font-size:100px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1px #e6e0d2;pointer-events:none;user-select:none}
+.client-row .os{font-size:18px;font-weight:700;color:var(--deep)}
+.client-row .desc{font-size:14px;color:#4a5b70;max-width:560px}
+.client-row .get{font-size:13px;color:var(--deep-3);border:1px solid var(--deep-3);padding:7px 18px;letter-spacing:.05em;white-space:nowrap;position:relative}
+.client-row .get:hover{border-color:var(--amber);color:var(--amber)}
+
+/* FAQ 按主题分组 */
+.faq-group{margin-bottom:56px}
+.faq-group>h3{font-size:20px;color:var(--deep);margin-bottom:20px;padding-left:14px;border-left:4px solid var(--amber)}
+.faq-item{position:relative;background:#fff;border:1px solid var(--line);padding:22px 24px 64px;margin-bottom:14px;overflow:hidden}
+.faq-item .bignum{position:absolute;bottom:-20px;right:8px;font-size:84px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1px #e6e0d2;pointer-events:none;user-select:none}
+.faq-item .q{font-weight:700;color:var(--deep-2);margin-bottom:8px;position:relative}
+.faq-item .q::before{content:"问 · ";color:var(--amber)}
+.faq-item .a{font-size:14.5px;color:#4a5b70;position:relative}
+.faq-item .a::before{content:"答 · ";color:var(--deep-3);font-weight:700}
+
+/* 页脚 */
+footer{background:var(--deep);color:#8fa5c0;padding:48px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer strong{color:#fff;font-size:16px;letter-spacing:.05em}
+footer a{color:#8fa5c0}
+footer a:hover{color:var(--amber)}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-note{grid-column:1;max-width:none}
+  .num-grid,.steps .num-grid{grid-template-columns:1fr 1fr}
+  .ladder{grid-template-columns:1fr;align-items:stretch}
+  .plan.step-2{padding-top:52px}
+  .client-row{grid-template-columns:1fr;gap:8px}
+}
+@media (max-width:560px){
+  .num-grid,.steps .num-grid{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .hero{padding:64px 0 80px}
+}
+</style><nav class="crumbs" aria-label="面包屑与目录">
+  <div class="wrap">
+    <ol>
+      <li>首页</li>
+      <li>Faisco</li>
+      <li>了解服务</li>
+    </ol>
+    <div class="toc">
+      <a href="#about">是什么</a>
+      <a href="#plans">套餐</a>
+      <a href="#howto">上手</a>
+      <a href="#clients">客户端</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="hero-kicker">先问清楚，再决定</span>
+      <h1>Fais<span>co</span></h1>
+      <p class="hero-lede">我们不打算用形容词说服你。这一页只做一件事：把你最可能问的问题摆出来，一个一个答清楚。</p>
+      <div class="hero-qs">
+        <a href="#about">Faisco 到底是什么？<em>01</em></a>
+        <a href="#plans">三档套餐，我该选哪一个？<em>02</em></a>
+        <a href="#howto">从注册到用上，要几步？<em>03</em></a>
+        <a href="#clients">我的设备上能装吗？<em>04</em></a>
+        <a href="#faq">流量、设备数、售后怎么算？<em>05</em></a>
+      </div>
+    </div>
+    <p class="hero-note">本页所有说明以问答方式组织。如果你读完仍有疑问，常见问题区域按主题分了组，可以直接跳过去。</p>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">SECTION 01</span>
+      <h2>Faisco 是什么？适合谁？</h2>
+      <p>三个最基础的问题，先回答掉，再谈别的。</p>
+    </div>
+    <div class="num-grid">
+      <article class="num-card">
+        <span class="q-label">问</span>
+        <h3>Faisco 提供什么？</h3>
+        <p>Faisco 提供按月订阅的网络服务，包含每月定量流量、多设备同时在线，以及按套餐区分的节点与功能权益。具体权益以套餐页列出的条目为准。</p>
+        <span class="bignum">01</span>
+      </article>
+      <article class="num-card">
+        <span class="q-label">问</span>
+        <h3>适合什么样的人？</h3>
+        <p>适合愿意花两分钟搞清楚规则的人：每月需要多少流量、几台设备同时用、是否在意流媒体与游戏场景。想清楚这三件事，你就知道该不该继续往下看。</p>
+        <span class="bignum">02</span>
+      </article>
+      <article class="num-card">
+        <span class="q-label">问</span>
+        <h3>不适合什么样的人？</h3>
+        <p>如果你期待“什么都不用管、装上就永远没问题”，那任何服务都做不到。网络体验受本地运营商、时段、设备影响，我们能做的是把规则写明白、把工单通道留好。</p>
+        <span class="bignum">03</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">SECTION 02</span>
+      <h2>三档套餐，怎么选？</h2>
+      <p>按用量逐级递进。从低到高排成阶梯，你对照自己的需求站上去就行。</p>
+    </div>
+    <div class="ladder">
+      <article class="plan step-1">
+        <h3>基础版</h3>
+        <p class="price">¥15<small>/月</small></p>
+        <p class="annual">按年付仅需 ¥150/年</p>
+        <ul>
+          <li>每月 100GB 极速流量</li>
+          <li>支持 3 台设备同时在线</li>
+          <li>解锁基础流媒体</li>
+          <li>普通线路节点池</li>
+        </ul>
+        <a class="cta" href="#">选基础版</a>
+        <span class="bignum">1</span>
+      </article>
+      <article class="plan step-2">
+        <span class="tag">多数人的选择</span>
+        <h3>旗舰版</h3>
+        <p class="price">¥35<small>/月</small></p>
+        <p class="annual">按年付仅需 ¥350/年</p>
+        <ul>
+          <li>每月 300GB 极速流量</li>
+          <li>支持 5 台设备同时在线</li>
+          <li>全节点原生流媒体解锁</li>
+          <li>IPLC 专线游戏加速优化</li>
+          <li>7x24 优先工单支持</li>
+        </ul>
+        <a class="cta" href="#">选旗舰版</a>
+        <span class="bignum">2</span>
+      </article>
+      <article class="plan step-3">
+        <h3>团队版</h3>
+        <p class="price">¥85<small>/月</small></p>
+        <p class="annual">按年付仅需 ¥850/年</p>
+        <ul>
+          <li>每月 1000GB 极速流量</li>
+          <li>支持 20 台设备同时在线</li>
+          <li>VIP 专属高带宽节点</li>
+          <li>支持企业定制路由</li>
+          <li>专属客户经理服务</li>
+        </ul>
+        <a class="cta" href="#">选团队版</a>
+        <span class="bignum">3</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="howto">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">SECTION 03</span>
+      <h2>从注册到用上，要几步？</h2>
+      <p>四步。每一步只回答一个问题。</p>
+    </div>
+    <div class="num-grid">
+      <article class="num-card">
+        <span class="q-label">第一步</span>
+        <h3>账号怎么开？</h3>
+        <p>在 Faisco 注册账号，用常用邮箱即可。注册后进入用户中心，所有后续操作都在那里完成。</p>
+        <span class="bignum">1</span>
+      </article>
+      <article class="num-card">
+        <span class="q-label">第二步</span>
+        <h3>套餐怎么买？</h3>
+        <p>对照上一节的阶梯选择档位，按月或按年支付。按年付价格更省，但建议先按月试用一个计费周期再决定。</p>
+        <span class="bignum">2</span>
+      </article>
+      <article class="num-card">
+        <span class="q-label">第三步</span>
+        <h3>客户端怎么装？</h3>
+        <p>根据你的设备系统，在下一节找到对应平台的说明，按提示完成安装与配置。</p>
+        <span class="bignum">3</span>
+      </article>
+      <article class="num-card">
+        <span class="q-label">第四步</span>
+        <h3>出问题找谁？</h3>
+        <p>先在常见问题里按主题查找；找不到答案再提交工单。旗舰版与团队版享有优先或专属支持通道。</p>
+        <span class="bignum">4</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="clients" id="clients">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">SECTION 04</span>
+      <h2>我的设备上能装吗？</h2>
+      <p>按平台逐行说明。下载地址以用户中心内提供的为准。</p>
+    </div>
+    <div class="client-list">
+      <div class="client-row">
+        <span class="os">Windows</span>
+        <p class="desc">桌面端客户端，安装后在用户中心复制订阅信息导入即可。适合办公与家用电脑。</p>
+        <a class="get" href="#">查看安装说明</a>
+        <span class="bignum">01</span>
+      </div>
+      <div class="client-row">
+        <span class="os">macOS</span>
+        <p class="desc">Mac 端客户端，配置方式与 Windows 一致，订阅信息在用户中心获取。</p>
+        <a class="get" href="#">查看安装说明</a>
+        <span class="bignum">02</span>
+      </div>
+      <div class="client-row">
+        <span class="os">iOS</span>
+        <p class="desc">iPhone 与 iPad 通过兼容客户端配置，具体可用客户端与配置步骤见用户中心文档。</p>
+        <a class="get" href="#">查看安装说明</a>
+        <span class="bignum">03</span>
+      </div>
+      <div class="client-row">
+        <span class="os">Android</span>
+        <p class="desc">安卓设备通过兼容客户端导入订阅使用，步骤以用户中心文档为准。</p>
+        <a class="get" href="#">查看安装说明</a>
+        <span class="bignum">04</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="no">SECTION 05</span>
+      <h2>常见问题</h2>
+      <p>按主题分了四组。找到你的问题所属的那一组，比从头翻到尾快得多。</p>
+    </div>
+
+    <div class="faq-group">
+      <h3>套餐与计费</h3>
+      <article class="faq-item">
+        <p class="q">月付和年付有什么区别？</p>
+        <p class="a">权益完全相同，只是计费方式不同。年付总价更低：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。不确定是否长期使用时，建议先月付。</p>
+        <span class="bignum">01</span>
+      </article>
+      <article class="faq-item">
+        <p class="q">套餐中途可以升级吗？</p>
+        <p class="a">可以在用户中心操作升级，升级后按新套餐权益生效。具体差价计算方式以用户中心页面显示为准。</p>
+        <span class="bignum">02</span>
+      </article>
+    </div>
+
+    <div class="faq-group">
+      <h3>流量与设备</h3>
+      <article class="faq-item">
+        <p class="q">每月流量用完了怎么办？</p>
+        <p class="a">流量按计费周期重置。基础版每月 100GB、旗舰版 300GB、团队版 1000GB。如果经常不够用，说明当前档位不适合你，建议升级到下一档。</p>
+        <span class="bignum">03</span>
+      </article>
+      <article class="faq-item">
+        <p class="q">设备同时在线数是怎么算的？</p>
+        <p class="a">按“同时连接”的设备数量计算，不是按注册设备数。基础版 3 台、旗舰版 5 台、团队版 20 台。不用的设备断开连接后，名额即释放。</p>
+        <span class="bignum">04</span>
+      </article>
+    </div>
+
+    <div class="faq-group">
+      <h3>安装与使用</h3>
+      <article class="faq-item">
+        <p class="q">客户端在哪里下载？</p>
+        <p class="a">登录用户中心后，在客户端或文档区域查看各平台的安装说明与获取方式。请不要从来路不明的第三方站点下载。</p>
+        <span class="bignum">05</span>
+      </article>
+      <article class="faq-item">
+        <p class="q">配置复杂吗？需要技术背景吗？</p>
+        <p class="a">不需要。常规流程是：安装客户端、在用户中心复制订阅信息、导入客户端。按文档一步步来即可，遇到问题再查本页或提交工单。</p>
+        <span class="bignum">06</span>
+      </article>
+    </div>
+
+    <div class="faq-group">
+      <h3>售后与支持</h3>
+      <article class="faq-item">
+        <p class="q">遇到问题怎么联系支持？</p>
+        <p class="a">通过用户中心提交工单。旗舰版享有 7x24 优先工单支持，团队版配有专属客户经理。基础版工单也会处理，只是优先级不同。</p>
+        <span class="bignum">07</span>
+      </article>
+      <article class="faq-item">
+        <p class="q">企业或团队有特殊需求怎么办？</p>
+        <p class="a">团队版支持企业定制路由，并配备专属客户经理。有定制需求的团队建议直接选择团队版后与客户经理沟通细节。</p>
+        <span class="bignum">08</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Faisco</strong>
+      <p>先问清楚，再决定。</p>
+    </div>
+    <div>
+      <a href="#about">是什么</a> ·
+      <a href="#plans">套餐</a> ·
+      <a href="#howto">上手</a> ·
+      <a href="#clients">客户端</a> ·
+      <a href="#faq">常见问题</a>
+    </div>
+  </div>
+</footer><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
